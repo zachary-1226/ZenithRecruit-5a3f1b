@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "zenithrecruit"
+version = "1.0.0"
+description = "A localized talent recruitment and management system."
+authors = ["Zachary"]
+
+[tool.poetry.dependencies]
+python = "^3.6"
+django = ">=2.1"
+djangorestframework-jwt = "*"
+Pillow = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
